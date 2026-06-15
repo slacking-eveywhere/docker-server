@@ -1,0 +1,129 @@
+{
+  "allow-direct-routing": false,
+  "authorization-plugins": [],
+  "bip": "",
+  "bip6": "",
+  "bridge": "",
+  "builder": {
+    "gc": {
+      "enabled": true,
+      "defaultReservedSpace": "10GB",
+      "policy": [
+        {
+          "maxUsedSpace": "512MB",
+          "keepDuration": "48h",
+          "filter": ["type=source.local"]
+        },
+        {
+          "reservedSpace": "10GB",
+          "maxUsedSpace": "100GB",
+          "keepDuration": "1440h"
+        },
+        {
+          "reservedSpace": "50GB",
+          "minFreeSpace": "20GB",
+          "maxUsedSpace": "200GB",
+          "all": true
+        }
+      ]
+    }
+  },
+  "cgroup-parent": "",
+  "containerd": "/run/containerd/containerd.sock",
+  "containerd-namespace": "docker",
+  "containerd-plugins-namespace": "docker-plugins",
+  "data-root": "/var/lib/docker",
+  "debug": false,
+  "default-address-pools": [
+    {
+      "base": "172.30.0.0/16",
+      "size": 24
+    },
+    {
+      "base": "172.31.0.0/16",
+      "size": 24
+    }
+  ],
+  "default-cgroupns-mode": "private",
+  "default-gateway": "",
+  "default-gateway-v6": "",
+  "default-network-opts": {},
+  "default-runtime": "runc",
+  "default-shm-size": "64M",
+  "default-ulimits": {
+    "nofile": {
+      "Hard": 64000,
+      "Name": "nofile",
+      "Soft": 64000
+    }
+  },
+  "dns": [],
+  "dns-opts": [],
+  "dns-search": [],
+  "exec-opts": [],
+  "exec-root": "/run/docker",
+  "experimental": false,
+  "features": {
+    "cdi": false,
+    "containerd-snapshotter": true
+  },
+  "fixed-cidr": "",
+  "fixed-cidr-v6": "",
+  "group": "",
+  "host-gateway-ip": "",
+  "hosts": ["unix:///var/run/docker.sock", "tcp://0.0.0.0:2376"],
+  "proxies": {
+    "http-proxy": "",
+    "https-proxy": "",
+    "no-proxy": ""
+  },
+  "icc": false,
+  "init": false,
+  "init-path": "/usr/bin/docker-init",
+  "insecure-registries": [],
+  "ip": "0.0.0.0",
+  "ip-forward": false,
+  "ip-masq": false,
+  "iptables": true,
+  "ip6tables": true,
+  "ipv6": false,
+  "labels": [],
+  "live-restore": true,
+  "log-driver": "json-file",
+  "log-format": "text",
+  "log-level": "",
+  "log-opts": {
+    "cache-disabled": "false",
+    "cache-max-file": "5",
+    "cache-max-size": "20m",
+    "cache-compress": "true",
+    "env": "os,customer",
+    "labels": "somelabel",
+    "max-file": "5",
+    "max-size": "10m"
+  },
+  "max-concurrent-downloads": 3,
+  "max-concurrent-uploads": 5,
+  "max-download-attempts": 5,
+  "mtu": 0,
+  "no-new-privileges": false,
+  "node-generic-resources": [],
+  "pidfile": "",
+  "raw-logs": false,
+  "registry-mirrors": [],
+  "runtimes": {},
+  "seccomp-profile": "",
+  "selinux-enabled": false,
+  "shutdown-timeout": 15,
+  "storage-driver": "overlay2",
+  "storage-opts": [],
+  "swarm-default-advertise-addr": "",
+  "tls": true,
+  "tlscacert": "/etc/docker/tls/ca.pem",
+  "tlscert": "/etc/docker/tls/server-cert.pem",
+  "tlskey": "/etc/docker/tls/server-key.pem",
+  "tlsverify": true,
+  "userland-proxy": true,
+  "userland-proxy-path": "/usr/bin/docker-proxy",
+  "userns-remap": ""
+}

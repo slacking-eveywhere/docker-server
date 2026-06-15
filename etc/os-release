@@ -1,0 +1,4 @@
+NAME="DockerOS"
+VERSION="1.0"
+ID=dockeros
+PRETTY_NAME="DockerOS 1.0"

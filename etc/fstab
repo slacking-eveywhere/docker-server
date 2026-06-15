@@ -1,0 +1,9 @@
+UUID=<ROOTFS_UUID>      /               ext4        ro                          0 1
+UUID=<DOCKER_UUID>      /var/lib/docker ext4        rw,nodev                    0 2
+
+proc                    /proc           proc        nosuid,nodev,noexec         0 0
+sysfs                   /sys            sysfs       ro,nosuid,nodev,noexec      0 0
+devtmpfs                /dev            devtmpfs    nosuid                      0 0
+
+tmpfs                   /run            tmpfs       rw,size=64M                 0 0
+tmpfs                   /tmp            tmpfs       rw,size=64M                 0 0
